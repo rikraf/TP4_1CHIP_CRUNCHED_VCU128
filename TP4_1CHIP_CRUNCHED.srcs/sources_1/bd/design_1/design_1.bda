@@ -268,6 +268,24 @@
             },
             "V7": {
                 "VT": "AC",
+                "BA": "0x000102000",
+                "HA": "0x000102FFF",
+                "BP": "C_BASEADDR",
+                "HP": "C_HIGHADDR",
+                "MA": "Data",
+                "MX": "/microblaze_riscv_0",
+                "MI": "M_AXI_DP",
+                "MS": "SEG_id_rom_AXI_0_reg0",
+                "MV": "xilinx.com:ip:microblaze_riscv:1.0",
+                "SX": "/id_rom_AXI_0",
+                "SI": "S_AXI",
+                "SS": "reg0",
+                "SV": "xilinx.com:module_ref:id_rom_AXI:1.0",
+                "TM": "data",
+                "TU": "register"
+            },
+            "V8": {
+                "VT": "AC",
                 "BA": "0x00110000",
                 "HA": "0x00110FFF",
                 "BP": "C_BASEADDR",
@@ -284,7 +302,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V8": {
+            "V9": {
                 "VT": "AC",
                 "BA": "0x40000000",
                 "HA": "0x4000FFFF",
@@ -302,7 +320,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V9": {
+            "V10": {
                 "VT": "AC",
                 "BA": "0x40010000",
                 "HA": "0x4001FFFF",
@@ -320,7 +338,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V10": {
+            "V11": {
                 "VT": "AC",
                 "BA": "0x40020000",
                 "HA": "0x4002FFFF",
@@ -338,7 +356,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V11": {
+            "V12": {
                 "VT": "AC",
                 "BA": "0x40030000",
                 "HA": "0x4003FFFF",
@@ -356,7 +374,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V12": {
+            "V13": {
                 "VT": "AC",
                 "BA": "0x40600000",
                 "HA": "0x4060FFFF",
@@ -374,7 +392,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V13": {
+            "V14": {
                 "VT": "AC",
                 "BA": "0x40800000",
                 "HA": "0x4080FFFF",
@@ -392,7 +410,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V14": {
+            "V15": {
                 "VT": "AC",
                 "BA": "0x40C00000",
                 "HA": "0x40C3FFFF",
@@ -410,7 +428,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V15": {
+            "V16": {
                 "VT": "AC",
                 "BA": "0x41200000",
                 "HA": "0x4120FFFF",
@@ -429,7 +447,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V16": {
+            "V17": {
                 "VT": "AC",
                 "BA": "0x41C00000",
                 "HA": "0x41C0FFFF",
@@ -447,7 +465,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V17": {
+            "V18": {
                 "VT": "AC",
                 "BA": "0x44A00000",
                 "HA": "0x44A0FFFF",
@@ -465,7 +483,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V18": {
+            "V19": {
                 "VT": "AC",
                 "BA": "0x044A10000",
                 "HA": "0x044A1FFFF",
@@ -483,7 +501,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V19": {
+            "V20": {
                 "VT": "AC",
                 "BA": "0x44B00000",
                 "HA": "0x44BFFFFF",
@@ -502,7 +520,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V20": {
+            "V21": {
                 "VT": "AC",
                 "BA": "0x080000000",
                 "HA": "0x0BFFFFFFF",
@@ -521,7 +539,7 @@
                 "TM": "data",
                 "TU": "memory"
             },
-            "V21": {
+            "V22": {
                 "VT": "AC",
                 "BA": "0x080000000",
                 "HA": "0x0BFFFFFFF",
@@ -540,7 +558,7 @@
                 "TM": "instruction",
                 "TU": "memory"
             },
-            "V22": {
+            "V23": {
                 "VT": "AC",
                 "BA": "0xC0000000",
                 "HA": "0xC007FFFF",
@@ -558,7 +576,7 @@
                 "TM": "data",
                 "TU": "memory"
             },
-            "V23": {
+            "V24": {
                 "VT": "AC",
                 "BA": "0xC2000000",
                 "HA": "0xC207FFFF",
@@ -688,6 +706,11 @@
             },
             {
                 "src": "V23",
+                "trg": "V2",
+                "EH": "2"
+            },
+            {
+                "src": "V24",
                 "trg": "V2",
                 "EH": "2"
             }

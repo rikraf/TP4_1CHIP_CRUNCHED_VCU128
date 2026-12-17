@@ -1,2 +1,0 @@
-cflags: -march=rv32imafc_zicsr_zifencei_zicbom -mabi=ilp32f
-linkflags: -march=rv32imafc_zicsr_zifencei_zicbomf
